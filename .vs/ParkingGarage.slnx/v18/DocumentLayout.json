@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkingticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkingticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\van.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\van.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\services\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:services\\parkingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\loaddatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\loaddatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\savedatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\savedatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkingdatasnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkingdatasnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkingpersistence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkingpersistence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\paymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\paymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\busiesthourreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\busiesthourreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|ParkingGarage (C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage){D9AF585C-63A3-4952-BB7C-3B9135C099E7}|C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Exceptions\\NoAvailableSpotException.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|ParkingGarage (C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage){D9AF585C-63A3-4952-BB7C-3B9135C099E7}|solutionrelative:Exceptions\\NoAvailableSpotException.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\interfaces\\ipriced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:interfaces\\ipriced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|ParkingGarage (C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage){D9AF585C-63A3-4952-BB7C-3B9135C099E7}|C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\bin\\Debug\\net11.0\\garage.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|ParkingGarage (C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage){D9AF585C-63A3-4952-BB7C-3B9135C099E7}|solutionrelative:bin\\Debug\\net11.0\\garage.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\occupancyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\occupancyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\dailyrevenuereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\dailyrevenuereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\services\\parkingpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:services\\parkingpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\interfaces\\iparkingpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:interfaces\\iparkingpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\spotsize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\spotsize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkingspot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\parkinglevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\parkinglevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|c:\\users\\haneen tito\\desktop\\oop project\\parkinggarage\\models\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66E5F5EA-12C5-67F8-7865-5BDAFC104828}|ParkingGarage.csproj|solutionrelative:models\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAADwv/kAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T20:21:14.554Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Van.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Van.cs",
+              "RelativeDocumentMoniker": "Models\\Van.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Van.cs",
+              "RelativeToolTip": "Models\\Van.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:36:52.466Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Motorcycle.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Motorcycle.cs",
+              "RelativeDocumentMoniker": "Models\\Motorcycle.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Motorcycle.cs",
+              "RelativeToolTip": "Models\\Motorcycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:36:38.38Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:36:22.589Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ParkingDataSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingDataSnapshot.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingDataSnapshot.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingDataSnapshot.cs",
+              "RelativeToolTip": "Models\\ParkingDataSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:24:41.809Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ParkingPersistence.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingPersistence.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingPersistence.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingPersistence.cs",
+              "RelativeToolTip": "Models\\ParkingPersistence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:23:39.275Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NoAvailableSpotException.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Exceptions\\NoAvailableSpotException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NoAvailableSpotException.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Exceptions\\NoAvailableSpotException.cs",
+              "RelativeToolTip": "Exceptions\\NoAvailableSpotException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:17:07.029Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Vehicle.cs",
+              "RelativeToolTip": "Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:10:37.753Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPriced.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Interfaces\\IPriced.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPriced.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Interfaces\\IPriced.cs",
+              "RelativeToolTip": "Interfaces\\IPriced.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T20:08:58.365Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "garage.json",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\bin\\Debug\\net11.0\\garage.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net11.0\\garage.json",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\bin\\Debug\\net11.0\\garage.json",
+              "RelativeToolTip": "bin\\Debug\\net11.0\\garage.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-25T19:36:31.579Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Invoice.cs",
+              "RelativeToolTip": "Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:51:20.619Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ParkingTicket.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingTicket.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingTicket.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingTicket.cs",
+              "RelativeToolTip": "Models\\ParkingTicket.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:40:35.853Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ParkingSpot.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingSpot.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingSpot.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingSpot.cs",
+              "RelativeToolTip": "Models\\ParkingSpot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:29:37.294Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ParkingLevel.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingLevel.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingLevel.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingLevel.cs",
+              "RelativeToolTip": "Models\\ParkingLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:29:05.218Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Garage.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Garage.cs",
+              "RelativeDocumentMoniker": "Models\\Garage.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\Garage.cs",
+              "RelativeToolTip": "Models\\Garage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:28:27.779Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SpotSize.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\SpotSize.cs",
+              "RelativeDocumentMoniker": "Models\\SpotSize.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\SpotSize.cs",
+              "RelativeToolTip": "Models\\SpotSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T18:27:55.714Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoadDataManager.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\LoadDataManager.cs",
+              "RelativeDocumentMoniker": "Models\\LoadDataManager.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\LoadDataManager.cs",
+              "RelativeToolTip": "Models\\LoadDataManager.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T01:52:45.356Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SaveDataManager.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\SaveDataManager.cs",
+              "RelativeDocumentMoniker": "Models\\SaveDataManager.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\SaveDataManager.cs",
+              "RelativeToolTip": "Models\\SaveDataManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T01:03:10.964Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OccupancyReport.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\OccupancyReport.cs",
+              "RelativeDocumentMoniker": "Models\\OccupancyReport.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\OccupancyReport.cs",
+              "RelativeToolTip": "Models\\OccupancyReport.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T00:36:18.515Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BusiestHourReport.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\BusiestHourReport.cs",
+              "RelativeDocumentMoniker": "Models\\BusiestHourReport.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\BusiestHourReport.cs",
+              "RelativeToolTip": "Models\\BusiestHourReport.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T00:08:48.653Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DailyRevenueReport.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\DailyRevenueReport.cs",
+              "RelativeDocumentMoniker": "Models\\DailyRevenueReport.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\DailyRevenueReport.cs",
+              "RelativeToolTip": "Models\\DailyRevenueReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T23:32:58.451Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentResult.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\PaymentResult.cs",
+              "RelativeDocumentMoniker": "Models\\PaymentResult.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\PaymentResult.cs",
+              "RelativeToolTip": "Models\\PaymentResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T21:03:37.782Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParkingSession.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingSession.cs",
+              "RelativeDocumentMoniker": "Models\\ParkingSession.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Models\\ParkingSession.cs",
+              "RelativeToolTip": "Models\\ParkingSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T17:45:52.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ParkingPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Services\\ParkingPaymentService.cs",
+              "RelativeDocumentMoniker": "Services\\ParkingPaymentService.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Services\\ParkingPaymentService.cs",
+              "RelativeToolTip": "Services\\ParkingPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T15:31:39.324Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IParkingPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Interfaces\\IParkingPaymentService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IParkingPaymentService.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Interfaces\\IParkingPaymentService.cs",
+              "RelativeToolTip": "Interfaces\\IParkingPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:06:35.415Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParkingService.cs",
+              "DocumentMoniker": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Services\\ParkingService.cs",
+              "RelativeDocumentMoniker": "Services\\ParkingService.cs",
+              "ToolTip": "C:\\Users\\Haneen Tito\\Desktop\\oop project\\ParkingGarage\\Services\\ParkingService.cs",
+              "RelativeToolTip": "Services\\ParkingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T20:48:25.896Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

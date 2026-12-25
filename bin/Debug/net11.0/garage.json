@@ -1,0 +1,56 @@
+{
+  "Name": "Smart Parking Garage",
+  "Levels": [
+    {
+      "LevelNumber": 1,
+      "Spots": [
+        {
+          "SpotId": 101,
+          "Size": 1,
+          "HasCharger": false,
+          "IsOccupied": true
+        },
+        {
+          "SpotId": 102,
+          "Size": 1,
+          "HasCharger": true,
+          "IsOccupied": false
+        }
+      ]
+    },
+    {
+      "LevelNumber": 2,
+      "Spots": [
+        {
+          "SpotId": 201,
+          "Size": 0,
+          "HasCharger": false,
+          "IsOccupied": true
+        },
+        {
+          "SpotId": 202,
+          "Size": 0,
+          "HasCharger": false,
+          "IsOccupied": false
+        }
+      ]
+    },
+    {
+      "LevelNumber": 3,
+      "Spots": [
+        {
+          "SpotId": 301,
+          "Size": 2,
+          "HasCharger": false,
+          "IsOccupied": true
+        },
+        {
+          "SpotId": 302,
+          "Size": 2,
+          "HasCharger": true,
+          "IsOccupied": false
+        }
+      ]
+    }
+  ]
+}
